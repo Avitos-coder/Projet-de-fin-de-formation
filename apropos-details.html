@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>À propos d'AIRIQ talents</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ===== Styles généraux ===== */
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f5f5f5;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin-left: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #0077cc;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      width: 100%;
+      height: 100vh;
+      background: url("image5.jpg") no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero h1 {
+      font-family: 'Montserrat', sans-serif;
+      color: white;
+      font-size: 4em;
+      text-shadow: 0 4px 10px rgba(0,0,0,0.7);
+      background: rgba(0, 91, 170, 0.7);
+      padding: 25px 50px;
+      border-radius: 12px;
+      text-align: center;
+      max-width: 90%;
+    }
+
+    /* ===== Section texte + image ===== */
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 50px auto;
+      gap: 40px;
+      align-items: stretch; /* <-- pour que texte et image aient même hauteur */
+      flex-wrap: wrap;
+      padding: 0 20px;
+    }
+
+    .texte, .image {
+      flex: 1;
+      min-width: 300px;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+    }
+
+    .texte.show, .image.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .texte h2 {
+      font-family: 'Montserrat', sans-serif;
+      color: #0077cc;
+      font-size: 2.2em;
+      margin-bottom: 20px;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .texte p {
+      font-size: 1.1em;
+      margin-bottom: 18px;
+      color: #444;
+    }
+
+    .image img {
+      width: 100%;
+      height: 100%;       /* <-- prendre toute la hauteur du texte */
+      object-fit: cover;  /* <-- garder proportions */
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+        padding: 0 15px;
+      }
+
+      .texte, .image {
+        transform: translateY(30px);
+      }
+
+      .hero h1 {
+        font-size: 2.5em;
+        padding: 15px 25px;
+      }
+
+      .texte h2 {
+        font-size: 1.8em;
+      }
+
+      .texte p {
+        font-size: 1rem;
+      }
+
+      .image img {
+        height: auto; /* sur mobile, on garde le ratio normal */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="brand" style="font-family: 'Montserrat', sans-serif; font-weight:700; font-size:1.5em; color:#0077cc; text-decoration:none;">EJC</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos-details.html">À propos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>À propos d'AIRIQ</h1>
+  </div>
+
+  <!-- Section texte + image -->
+<section class="container">
+  <div class="texte">
+    <p>
+AIRIQ Talents est une entreprise dynamique et innovante, dédiée à offrir des solutions de pointe dans le secteur des talents et des technologies. Fondée avec l’ambition de transformer les industries, notre mission est de recruter, immigrer, intégrer et former des talents exceptionnels. Nous nous distinguons par notre engagement envers l’excellence, la durabilité et la satisfaction de nos clients. Notre équipe de professionnels qualifiés s’investit quotidiennement pour concevoir des services adaptés aux besoins évolutifs de notre clientèle mondiale.    <p>
+Placée à l’avant-garde grâce à un accent marqué sur la recherche et le développement, AIRIQ Talents intègre les dernières avancées technologiques tout en adoptant des pratiques respectueuses de l’environnement. Notre siège social, un bâtiment moderne et inspirant, incarne notre esprit avant-gardiste et constitue un hub de créativité et de collaboration.    </p>
+    <p>
+      Rejoignez-nous dans notre quête pour façonner l'avenir, où l'innovation rencontre l'intégrité.
+    </p>
+  </div>
+  <div class="image">
+    <img src="apropos1.jpg" alt="Illustration EJC">
+  </div>
+</section>
+
+<style>
+.container {
+  display: flex;
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: stretch; /* texte et image même hauteur */
+  overflow: hidden;     /* permet animation “hors écran” */
+}
+
+.texte, .image {
+  flex: 1;
+}
+
+/* Texte */
+.texte p {
+  font-size: 1.1em;
+  line-height: 1.8;
+  color: #333;
+}
+
+/* Image */
+.image img {
+  width: 80%;
+  height:150%;         /* prend toute la hauteur du texte */
+  object-fit: cover;    /* garde proportion rectangle */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Animation initiale */
+.texte, .image {
+  opacity: 0;
+  transform: translateX(0);
+}
+
+/* Texte sort de gauche, image sort de droite */
+.texte.show {
+  opacity: 1;
+  transform: translateX(0);
+  animation: slideInLeft 1s forwards;
+}
+
+.image.show {
+  opacity: 1;
+  transform: translateX(0);
+  animation: slideInRight 1s forwards;
+}
+
+/* Animations keyframes */
+@keyframes slideInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive mobile */
+@media(max-width:768px){
+  .container {
+    flex-direction: column;
+  }
+  .image img {
+    height: auto;
+    margin-top: 20px;
+  }
+}
+</style>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.texte, .image').forEach(el => {
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+  <!-- Section Notre Mission -->
+<section class="notre-mission" style="
+  background-image: url('mission.jpg'); /* remplace par ton image */
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px;
+  color: white;
+  text-align: center;
+  position: relative;
+  margin-top: 50px;
+">
+  <!-- Overlay sombre -->
+  <div style="
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background-color: rgba(0,0,0,0.5);
+  "></div>
+
+  <!-- Contenu -->
+  <div style="position: relative; max-width: 1000px; margin: auto; z-index: 1;">
+    <h2 style="color: orange; font-size: 3em; margin-bottom: 20px;" class="animate-title">Notre Mission: Recruter, Immigrer, Intégrer et Former</h2>
+    <p style="font-size: 1.5em; margin-bottom: 50px;" class="animate-text">Nous nous engageons :</p>
+    
+    <ul style="list-style: none; padding: 0; font-size: 1.5em;" class="animate-list">
+      <li style="margin-bottom: 20px;" class="animate-item">🔹 Identifier et recruter les talents prometteurs</li>
+      <li style="margin-bottom: 20px;" class="animate-item">🔹 Faciliter l’immigration et l’intégration</li>
+      <li style="margin-bottom: 20px;" class="animate-item">🔹 Former pour renforcer les compétences professionnelles</li>
+      <li style="margin-bottom: 20px;" class="animate-item">🔹 Offrir des opportunités concrètes d’évolution</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+  /* Animations CSS */
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-title {
+    animation: fadeInUp 0.8s ease-out forwards;
+    opacity: 0;
+  }
+
+  .animate-text {
+    animation: fadeInUp 1s ease-out 0.2s forwards; /* Décalage de 0.2s */
+    opacity: 0;
+  }
+
+  .animate-list .animate-item {
+    animation: fadeInUp 0.5s ease-out forwards;
+    opacity: 0;
+  }
+
+  .animate-list .animate-item:nth-child(1) { animation-delay: 0.6s; }
+  .animate-list .animate-item:nth-child(2) { animation-delay: 0.9s; }
+  .animate-list .animate-item:nth-child(3) { animation-delay: 1.2s; }
+  .animate-list .animate-item:nth-child(4) { animation-delay: 1.5s; }
+
+  /* Activation des animations au chargement */
+  .notre-mission.animated .animate-title,
+  .notre-mission.animated .animate-text,
+  .notre-mission.animated .animate-item {
+    opacity: 1;
+  }
+</style>
+
+<script>
+  window.addEventListener('load', function() {
+    const missionSection = document.querySelector('.notre-mission');
+    missionSection.classList.add('animated');
+  });
+</script>
+<!-- Section Notre Vision -->
+<section class="vision-section" style="padding:60px 20px; background-color:#f4f4f4;">
+  <h1 class="vision-titre">Notre Vision : Un monde d'opportunités sans frontière</h1>
+
+  <div class="vision-container">
+    <!-- Texte -->
+    <div class="vision-texte">
+      <p>
+        Chez AIRIQ Talents, nous rêvons d’un monde où chaque talent international trouve sa voie vers une carrière épanouissante au Canada. Grâce à notre plateforme de recrutement propulsée par l’intelligence artificielle, nous connectons les candidats du monde entier aux opportunités professionnelles des entreprises canadiennes. Notre vision est de créer un pont inclusif, innovant et de haute qualité entre les aspirations globales et le dynamisme du marché canadien, transformant les rêves en réussites professionnelles durables.
+      </p>
+    </div>
+
+    <!-- Image -->
+    <div class="vision-image">
+      <img src="vision.jpg" alt="Notre Vision Illustration">
+    </div>
+  </div>
+</section>
+
+<style>
+.vision-titre {
+  font-size: 3em;
+  font-weight: bold;
+  color: rgb(255, 81, 0);
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* Conteneur texte + image */
+.vision-container {
+  display: flex;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: flex-start;
+  overflow: hidden; /* permet animation “hors écran” */
+}
+
+/* Texte sort de gauche */
+.vision-texte {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  opacity: 0;
+  transform: translateX(-150px); /* départ hors écran gauche */
+  transition: all 1s ease-out;
+}
+
+/* Image sort de droite */
+.vision-image {
+  flex: 1;
+  opacity: 0;
+  transform: translateX(150px); /* départ hors écran droite */
+  transition: all 1s ease-out;
+}
+
+.vision-image img {
+  width: 70%;
+  height: 375px; /* rectangle fixe */
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(113, 144, 55, 0.2);
+  display: block;
+}
+
+/* Classe pour déclencher l’animation */
+.visible-left {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.visible-right {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .vision-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .vision-image img {
+    width: 100%;
+    height: auto; /* garde proportions sur mobile */
+    margin-top: 20px;
+  }
+}
+</style>
+
+<script>
+window.addEventListener('load', () => {
+  const texte = document.querySelector('.vision-texte');
+  const image = document.querySelector('.vision-image');
+
+  // Animation : texte à gauche, image à droite
+  setTimeout(() => texte.classList.add('visible-left'), 200);
+  setTimeout(() => image.classList.add('visible-right'), 600);
+});
+</script>
+
+
+
+
+<!-- Section Nos Engagements -->
+<section class="engagement-section">
+  <div class="engagement-hero">
+    <h1>Nos Engagements</h1>
+    <p class="hero-subtext">Chez AIRIQ Talents, nous connectons les talents aux opportunités mondiales.</p>
+  </div>
+
+  <div class="engagement-points">
+    <div class="point">
+      <div class="point-circle">1</div>
+      <p>Adaptabilité : Nous évoluons avec agilité.</p>
+    </div>
+    <div class="point">
+      <div class="point-circle">2</div>
+      <p>Inclusion : Chaque voix compte.</p>
+    </div>
+    <div class="point">
+      <div class="point-circle">3</div>
+      <p>Réseau Global : Opportunités internationales.</p>
+    </div>
+    <div class="point">
+      <div class="point-circle">4</div>
+      <p>Innovation : Stratégies et technologies de pointe.</p>
+    </div>
+    <div class="point">
+      <div class="point-circle">5</div>
+      <p>Qualité : Excellence et réussite pérenne.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.engagement-section {
+  font-family: 'Comic Sans MS', cursive, Arial, sans-serif; /* Police bizarre */
+  background: linear-gradient(45deg, #f0f0f0, #d0d0d0); /* Dégradé sans image */
+  padding: 50px 20px;
+}
+
+.engagement-hero {
+  position: relative;
+  width: 100%;
+  height: 300px; /* Réduite pour équilibrer sans image */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ff4500; /* Orange vif pour un effet bizarre */
+  text-align: center;
+  overflow: hidden;
+}
+
+.engagement-hero h1 {
+  font-size: 4em;
+  font-weight: bold;
+  margin: 0;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+  animation: wobble 2s infinite; /* Animation de tremblement */
+}
+
+.engagement-hero .hero-subtext {
+  margin-top: 20px;
+  font-size: 1.5em;
+  color: #ff4500;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.7);
+  animation: wobble 2s infinite 0.2s; /* Décalage pour effet séquentiel */
+}
+
+/* Animation de tremblement */
+@keyframes wobble {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px) rotate(-1deg); }
+  50% { transform: translateX(5px) rotate(1deg); }
+  75% { transform: translateX(-5px) rotate(-1deg); }
+}
+
+/* Points sous l'image */
+.engagement-points {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: 50px auto;
+  gap: 30px;
+}
+
+.point {
+  flex: 1 1 180px;
+  text-align: center;
+  animation: fadeInWobble 1s forwards; /* Animation d'apparition avec tremblement */
+}
+
+.point:nth-child(1) { animation-delay: 0.2s; }
+.point:nth-child(2) { animation-delay: 0.4s; }
+.point:nth-child(3) { animation-delay: 0.6s; }
+.point:nth-child(4) { animation-delay: 0.8s; }
+.point:nth-child(5) { animation-delay: 1s; }
+
+@keyframes fadeInWobble {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg);
+  }
+  70% { transform: translateX(-5px) rotate(-1deg); }
+  85% { transform: translateX(5px) rotate(1deg); }
+  100% { transform: translateX(0) rotate(0deg); }
+}
+
+.point-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #0077cc;
+  color: white;
+  font-size: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.point p {
+  font-size: 1.2em;
+  font-weight: bold;
+  animation: wobble 2s infinite; /* Animation de tremblement sur le texte */
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .engagement-hero h1 {
+    font-size: 2.5em;
+  }
+  .engagement-hero .hero-subtext {
+    font-size: 1em;
+  }
+  .point-circle {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5em;
+  }
+  .point p {
+    font-size: 1em;
+  }
+}
+</style>
+
+<!-- Section Éducation -->
+<section class="section-engagement" style="padding:60px 20px; background-color:#f9f9f9;">
+  <div class="container-engagement" style="display:flex; max-width:1200px; margin:auto; gap:30px; align-items:stretch; flex-wrap:wrap;">
+    
+    <!-- 3 Images à gauche -->
+    <div class="image-engagement" style="flex:1; min-width:300px; display:flex; flex-direction:column; gap:20px;">
+      <img src="education1.jpg" alt="Éducation 1" style="width:100%; flex:1; object-fit:cover; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+      <img src="education2.jpg" alt="Éducation 2" style="width:100%; flex:1; object-fit:cover; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+      <img src="education3.jpg" alt="Éducation 3" style="width:100%; flex:1; object-fit:cover; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+    </div>
+    
+    <!-- Texte à droite -->
+    <div class="texte-engagement" style="flex:1; min-width:300px; display:flex; flex-direction:column; justify-content:center;">
+      <h2 style="color:#c0392b; font-size:2.5em; margin-bottom:20px;">Programme Éducatif AIRIQ Talents</h2>
+      <p style="color:#222; font-size:1.2em; line-height:1.8; margin-bottom:20px;">
+        Nous croyons fermement que l’éducation est le pilier essentiel pour libérer le potentiel des jeunes diplômés. Chez AIRIQ Talents, notre mission est de fournir une plateforme dynamique où les talents émergents peuvent s’épanouir grâce à des formations innovantes. Nos programmes sont conçus pour doter les participants de compétences pratiques et théoriques, leur permettant de naviguer avec confiance dans un monde professionnel en constante évolution.
+      </p>
+      <p>Nos ateliers interactifs et personnalisés offrent un espace d’apprentissage collaboratif, où les jeunes talents développent des compétences clés telles que la pensée critique, la résolution de problèmes et le leadership. En combinant des approches pédagogiques modernes avec des mentors expérimentés, AIRIQ Talents crée un environnement stimulant qui encourage l’innovation et la créativité. Chaque atelier est adapté aux besoins spécifiques des participants, garantissant une expérience enrichissante et pertinente.</p>
+      <p>L’accompagnement individualisé est au cœur de notre programme. Nous offrons un suivi personnalisé pour aider chaque participant à définir ses objectifs professionnels et à tracer un chemin clair vers le succès. En intégrant des opportunités de réseautage avec des leaders d’industrie, AIRIQ Talents prépare les jeunes diplômés à devenir les leaders visionnaires de demain, prêts à relever les défis d’un monde en mutation.</p>
+      <ul style="color:#222; font-size:1.5em; list-style:none; padding-left:0;">
+        <li style="margin-bottom:20px;">🎓 Formation continue et pratique  
+        Chez AIRIQ Talents, l’excellence et la qualité sont au cœur de notre approche éducative. Nos formations continues, conçues avec soin, allient théorie et pratique pour offrir une expérience d’apprentissage immersive. Chaque programme est pensé pour renforcer les compétences des jeunes diplômés, en favorisant l’innovation et l’inclusion, afin qu’ils puissent exceller dans un monde professionnel diversifié et en constante évolution.</li>
+
+        <li style="margin-bottom:20px;">🎓 Ateliers interactifs et mentorat  
+        Nos ateliers interactifs incarnent l’esprit collaboratif d’AIRIQ Talents, où la diversité et la créativité sont célébrées. Guidés par des mentors expérimentés, ces espaces dynamiques permettent aux participants de développer des compétences essentielles comme le leadership et la résolution de problèmes. Grâce à un mentorat personnalisé, nous cultivons le potentiel unique de chaque individu, en promouvant une approche inclusive qui valorise toutes les perspectives.</li>
+
+        <li style="margin-bottom:20px;">🎓 Accès aux ressources et opportunités internationales  
+        AIRIQ Talents ouvre les portes d’un réseau mondial d’opportunités. En offrant un accès à des ressources de haute qualité et à des connexions internationales, nous permettons à nos participants de s’épanouir dans un contexte global. Que ce soit à travers des partenariats avec des leaders d’industrie ou des projets transnationaux, notre programme favorise l’ambition et l’ouverture pour préparer les talents à un avenir sans frontières.</li>
+
+        <li style="margin-bottom:20px;">🎓 Soutien personnalisé pour chaque participant  
+        L’inclusion est la pierre angulaire d’AIRIQ Talents. Nous offrons un accompagnement sur mesure, adapté aux aspirations et besoins de chaque participant. Ce soutien individualisé, combiné à notre engagement envers la qualité, garantit que chaque jeune diplômé est équipé pour transformer ses ambitions en réussites concrètes. Avec AIRIQ Talents, chaque parcours est une opportunité de briller et de contribuer à un monde plus inclusif et innovant.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+</section>
+<!-- Bouton Retour à l'accueil -->
+<div style="text-align:center; margin:40px 0;">
+  <a href="index.html" style="
+      display:inline-block;
+      padding:15px 30px;
+      background-color:#005baa;
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      border-radius:5px;
+      transition:0.3s;
+  ">Retour à l'accueil</a>
+</div>
+<!-- Footer -->
+<footer style="background-color:#222; color:#eee; padding:50px 20px; font-family:Arial, sans-serif;">
+  <div style="max-width:1200px; margin:auto; display:flex; flex-wrap:wrap; gap:40px; justify-content:space-between;">
+    
+    <!-- Section Contact -->
+    <div style="flex:1; min-width:250px;">
+      <h3 style="color:#ff6600;">Contactez-nous</h3>
+      <p>Email: contact@ejc.com</p>
+      <p>Téléphone: +237 6X XX XX XX</p>
+      <p>Adresse: Yaoundé, Cameroun</p>
+    </div>
+    
+    <!-- Liens rapides -->
+    <div style="flex:1; min-width:200px;">
+      <h3 style="color:#ff6600;">Liens rapides</h3>
+      <ul style="list-style:none; padding:0;">
+        <li><a href="index.html" style="color:#eee; text-decoration:none;">Accueil</a></li>
+        <li><a href="apropos-details.html" style="color:#eee; text-decoration:none;">À propos</a></li>
+        <li><a href="#" style="color:#eee; text-decoration:none;">Services</a></li>
+        <li><a href="#" style="color:#eee; text-decoration:none;">Offres d'emploi</a></li>
+      </ul>
+    </div>
+    
+    <!-- Réseaux sociaux -->
+    <div style="flex:1; min-width:200px;">
+      <h3 style="color:#ff6600;">Suivez-nous</h3>
+      <p>
+        <a href="#" style="color:#eee; margin-right:15px; text-decoration:none;">Facebook</a>
+        <a href="#" style="color:#eee; margin-right:15px; text-decoration:none;">Twitter</a>
+        <a href="#" style="color:#eee; margin-right:15px; text-decoration:none;">LinkedIn</a>
+        <a href="#" style="color:#eee; text-decoration:none;">Instagram</a>
+      </p>
+    </div>
+
+  </div>
+
+  <hr style="margin:40px auto; border-color:#444; max-width:1200px;">
+
+  <p style="text-align:center; color:#888;">&copy; 2025 EJC. Tous droits réservés.</p>
+</footer>
+</body>
+</html>

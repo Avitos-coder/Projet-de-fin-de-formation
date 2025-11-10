@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Envoyer mon CV - AIRIQ</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      text-align: center;
+    }
+
+    /* --- Animation pour la grande image --- */
+    .image-section {
+      opacity: 0;
+      transform: translateX(100%); /* commence hors écran à droite */
+      animation: slideIn 1s forwards;
+      animation-delay: 0.3s;
+    }
+
+    @keyframes slideIn {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .image-section img {
+      width: 45%;
+      max-height: 600px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    /* --- Bouton Postuler collé et effet hover --- */
+    .postuler-btn {
+      display: block;
+      margin: -10px auto 50px auto; /* remonte le bouton vers l'image */
+      padding: 16px 35px;
+      background-color: #ff6600;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: background 0.4s, transform 0.3s;
+    }
+
+    .postuler-btn:hover {
+      background: linear-gradient(90deg, #ff6600, #ff9900);
+      transform: scale(1.05);
+    }
+
+    /* --- Responsive mobile --- */
+    @media (max-width: 768px) {
+      .image-section img {
+        width: 90%;
+        height: auto;
+      }
+
+      .postuler-btn {
+        padding: 14px 25px;
+        margin-top: 10px; /* bouton proche de l'image */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Grande image -->
+  <div class="image-section">
+    <img src="cv.jpg" alt="Envoyer votre CV">
+  </div>
+<!-- Section après le bouton Postuler -->
+  <section class="section-apres-postuler" style="padding:60px 20px; background-color:#f9f9f9;">
+    <div class="container" style="display:flex; align-items:center; gap:30px; max-width:1200px; margin:auto; flex-wrap:wrap;">
+      <!-- Bouton Postuler -->
+      <a href="candidature.html" class="postuler-btn">Postuler</a>
+
+
+<!-- Nouvelle section après le bouton -->
+<section class="section-apres-postuler">
+
+  <div class="container">
+    <div class="top-content">
+      <!-- Texte -->
+      <div class="texte">
+        <p>
+          AIRIQ Talents connecte des candidats talentueux d’Afrique, des Amériques, d’Asie, d’Europe et d’Océanie à des opportunités de carrière uniques au Canada. Grâce à notre réseau international, nos partenariats avec des entreprises prestigieuses et le soutien du gouvernement canadien, nous matching vos compétences avec des postes dans divers secteurs : construction, santé, ingénierie, agriculture, hôtellerie, IT, etc.
+        </p>
+        <p>
+          Chaque mois, nous proposons de nouvelles offres d’emploi adaptées à tous les profils, des débutants aux experts. Nous vous accompagnons de la candidature à l’installation au Canada, en gérant les démarches administratives et l’obtention du permis de travail pour une transition fluide.
+        </p>
+      </div>
+
+      <!-- Image -->
+      <div class="image">
+        <img src="sect.jpg" alt="Illustration section">
+      </div>
+    </div>
+
+    <!-- 3ème paragraphe -->
+    <div class="troisieme-paragraphe">
+      <p>
+        Avec AIRIQ Talents, réalisez vos ambitions professionnelles au Canada grâce à notre guidance et nos ressources fiables.
+      </p>
+    </div>
+  </div>
+</section>
+
+<style>
+/* ===== Section et animation ===== */
+.section-apres-postuler {
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  overflow: hidden;
+  animation: slideUpSection 1s ease-out forwards;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  width: 100%;
+  position: relative;
+}
+
+/* ===== Top content : texte + image ===== */
+.top-content {
+  display: flex;
+  gap: 30px;
+  align-items: stretch; /* même hauteur */
+}
+
+.texte {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 20px;
+  font-size: 1.2em;
+  color: #333;
+}
+
+.image {
+  flex: 1;
+  overflow: hidden; /* coupe le bas */
+  border-radius: 10px;
+  display: flex;
+}
+
+.image img {
+  width: 80%;
+  height: 150%;        
+  object-fit: cover;   
+  object-position: top; 
+  display: block;
+}
+
+/* ===== Troisième paragraphe ===== */
+.troisieme-paragraphe {
+  font-style: italic;           /* style différent */
+  border-top: 1px solid #ccc;   /* petite séparation */
+  color: #333;
+  font-size: 1.2em;
+  text-align: center;
+  padding: 20px;
+  margin-top: 12px;
+  transform: translateY(100%);
+  animation: slideUpCTA 0.8s 0.5s ease-out forwards;
+}
+
+/* ===== Animations ===== */
+@keyframes slideUpSection {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes slideUpCTA {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* ===== Responsive mobile ===== */
+@media (max-width: 768px) {
+  .top-content {
+    flex-direction: column;
+  }
+
+  .image {
+    height: 250px; 
+  }
+
+  .troisieme-paragraphe {
+    transform: none;
+    animation: none;
+    border-top: 1px solid #ccc;
+  }
+}
+</style>
+
+
+<section class="domaines-postes">
+  <div class="container-domaines">
+    
+    <!-- Titre -->
+    <h2 class="titre-section">
+      Domaines et postes disponibles
+    </h2>
+    
+    <!-- Paragraphe 1 -->
+    <p class="paragraphe1">
+      Chez Airiq Talents, nous croyons que le talent n’a pas de frontières et que chaque individu peut contribuer à façonner un avenir innovant. Notre organisation opère dans tous les domaines d’activité, des technologies de pointe à la gestion de projets, en passant par la logistique, le marketing, les ressources humaines, et bien plus encore. Que vous soyez passionné par l’intelligence artificielle, la création de contenu, la stratégie d’entreprise ou les opérations sur le terrain, il y a une place pour vous dans notre constellation de talents.
+    </p>
+    
+    <!-- Paragraphe 2 -->
+    <p class="paragraphe2">
+      Nous ouvrons nos portes à tous les postes, des rôles stratégiques aux fonctions opérationnelles, des débutants aux experts chevronnés. Chez Airiq Talents, la seule condition pour rejoindre notre équipe est de savoir lire et écrire. Cette exigence simple reflète notre engagement envers l’inclusion et l’accessibilité, permettant à chacun, peu importe son parcours, de contribuer à notre mission. Si vous maîtrisez l’anglais, c’est un atout supplémentaire qui renforcera votre impact dans notre réseau global, mais ce n’est pas une obligation – votre motivation et votre potentiel sont au cœur de notre vision.
+    </p>
+    
+    <!-- Paragraphe 3 -->
+    <p class="paragraphe3">
+      Que vous soyez un innovateur, un communicant, un analyste ou un bâtisseur, Airiq Talents vous offre une plateforme pour transformer vos idées en réalités. Rejoignez une équipe où la diversité des compétences et des perspectives convergent pour créer des solutions durables et transformer les ambitions en réussites. Postulez dès aujourd’hui et faites partie de notre aventure mondiale !
+    </p>
+    
+  </div>
+</section>
+
+<style>
+/* Section */
+.domaines-postes {
+  padding: 60px 20px;
+  background-color: #7d9db0;
+  overflow: hidden;
+  animation: slideInLeft 1s ease-out forwards;
+}
+
+/* Container centré */
+.container-domaines {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+/* Titre */
+.titre-section {
+  color: #ba5151;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+/* Paragraphes avec taille plus grande */
+.paragraphe1 {
+  color: #804d4d;
+  font-size: 1.2em;   /* taille un peu plus grande */
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.paragraphe2 {
+  color: #ffffff;
+  font-size: 1.2em;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.paragraphe3 {
+  color: #000000;
+  font-size: 1.2em;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+/* Animation slide-in depuis la gauche */
+@keyframes slideInLeft {
+  from { transform: translateX(-100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* Responsive mobile */
+@media (max-width: 768px) {
+  .paragraphe1,
+  .paragraphe2,
+  .paragraphe3 {
+    font-size: 1.1em;
+    padding: 0 10px;
+  }
+}
+</style>
+
+<!-- Section Pourquoi choisir AIRIQ -->
+<section style="position: relative; background-image: url('av.jpg'); background-size: cover; background-position: center; padding: 80px 20px; color: white; text-align: center;">
+  
+  <!-- Fond semi-transparent pour lisibilité -->
+  <div style="background-color: rgba(0,0,0,0.5); padding: 60px 20px; border-radius: 10px; max-width: 1200px; margin: auto;">
+    
+    <!-- Titre -->
+    <h2 style="font-size: 3em; margin-bottom: 20px; color: white;">Pourquoi choisir AIRIQ talents pour trouver emploi au Canada ?</h2>
+    
+    <!-- Petit texte -->
+    <p style="font-size: 1.2em; margin-bottom: 40px; color: white;">
+      Chez AIRIQ Talents, nous simplifions votre recherche d’emploi au Canada en connectant vos talents à des opportunités uniques. Voici cinq raisons de nous choisir pour lancer votre carrière dans ce pays dynamique :    
+    </p>
+    
+    <!-- 5 gros points -->
+    <div style="display: flex; flex-direction: column; align-items: flex-start; color: white; font-size: 1.2em; gap: 15px; margin-top: 20px;">
+      <div>
+        <span>✔️</span> <span>Réseau global, impact local : Grâce à notre réseau international, nous vous connectons à des employeurs canadiens de premier plan, de Toronto à Vancouver, dans des secteurs comme la technologie, la logistique ou le marketing.</span>
+      </div>
+      <div>
+        <span>✔️</span> <span>Accessibilité pour tous : Savoir lire et écrire suffit pour postuler ! L’anglais est un atout, mais pas une obligation. Nous adaptons nos services aux nouveaux arrivants et à tous les profils, facilitant l’accès au marché canadien.</span>
+      </div>
+      <div>
+        <span>✔️</span> <span>Inclusion au cœur de notre mission : Nous valorisons chaque perspective, créant un environnement où la diversité des talents – qu’ils soient locaux ou internationaux – propulse des carrières inclusives.</span>
+      </div>
+      <div>
+        <span>✔️</span> <span>Innovation pour votre succès : Nos outils basés sur l’IA identifient les opportunités émergentes et vous offrent des formations pour transformer vos ambitions en réussites durables.</span>
+      </div>
+      <div>
+        <span>✔️</span> <span>Qualité exceptionnelle : AIRIQ Talents garantit des services de haut niveau, avec un matching précis et un accompagnement personnalisé (CV, entretiens, visas) pour des résultats concrets.</span>
+        <p><span style="color:red;">Postulez dès aujourd’hui et intégrez notre constellation de talents pour briller sur le marché du travail canadien !</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Bouton Retour à l'accueil -->
+<div style="text-align:center; margin:40px 0;">
+  <a href="index.html" style="
+      display:inline-block;
+      padding:15px 30px;
+      background-color:#005baa;
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      border-radius:5px;
+      transition:0.3s;
+  ">Retour à l'accueil</a>
+</div>
+<!-- Footer -->
+<footer style="background-color:#222; color:#eee; padding:50px 20px; font-family:Arial, sans-serif;">
+  <div style="max-width:1200px; margin:auto; display:flex; flex-wrap:wrap; gap:40px; justify-content:space-between;">
+    
+    <!-- Section Contact -->
+    <div style="flex:1; min-width:250px;">
+      <h3 style="color:#ff6600;">Contactez-nous</h3>
+      <p>Email: contact@ejc.com</p>
+      <p>Téléphone: +237 6X XX XX XX</p>
+      <p>Adresse: Yaoundé, Cameroun</p>
+    </div>
+    
+    <!-- Liens rapides -->
+    <div style="flex:1; min-width:200px;">
+      <h3 style="color:#ff6600;">Liens rapides</h3>
+      <ul style="list-style:none; padding:0;">
+        <li><a href="index.html" style="color:#eee; text-decoration:none;">Accueil</a></li>
+        <li><a href="apropos-details.html" style="color:#eee; text-decoration:none;">À propos</a></li>
+        <li><a href="#" style="color:#eee; text-decoration:none;">Services</a></li>
+        <li><a href="#" style="color:#eee; text-decoration:none;">Offres d'emploi</a></li>
+      </ul>
+    </div>
+    
+    <!-- Réseaux sociaux -->
+    <div style="flex:1; min-width:200px;">
+      <h3 style="color:#ff6600;">Suivez-nous</h3>
+      <p>
+        <a href="#" style="color:#eee; margin-right:15px; text-decoration:none;">Facebook</a>
+        <a href="#" style="color:#eee; margin-right:15px; text-decoration:none;">Twitter</a>
+        <a href="#" style="color:#eee; margin-right:15px; text-decoration:none;">LinkedIn</a>
+        <a href="#" style="color:#eee; text-decoration:none;">Instagram</a>
+      </p>
+    </div>
+
+  </div>
+
+  <hr style="margin:40px auto; border-color:#444; max-width:1200px;">
+
+  <p style="text-align:center; color:#888;">&copy; 2025 AIRIQ talents. Tous droits réservés.</p>
+</footer>
+
+
+
+
+</body>
+</html>

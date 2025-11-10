@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Immigration - AIRIQ</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      padding: 40px;
+    }
+
+    /* Image + texte superposé */
+    .hero-image {
+      position: relative;
+      flex: 1;
+      height: 400px;
+      background: url('imigrat.jpg') center/cover no-repeat;
+      border-radius: 10px;
+      overflow: hidden;
+
+      /* Animation départ */
+      transform: translateY(-100px);
+      opacity: 0;
+      transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+    }
+    .hero-image.animated {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .hero-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: #fff;
+      text-align: center;
+    }
+
+    .hero-text h1 {
+      font-size: 42px;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+
+    .hero-text p {
+      font-size: 20px;
+      margin-top: 10px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+    }
+
+    /* Bloc texte à droite */
+    .content-text {
+      flex: 1;
+      text-align: left;
+
+      /* Animation départ */
+      opacity: 0;
+      transform: translateY(50px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .content-text.animated {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .content-text h2 {
+      color: #ec0e64;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .content-text p {
+      font-size: 18px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+      }
+
+      .hero-image {
+        width: 100%;
+        height: 300px;
+      }
+
+      .content-text {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="hero">
+    <!-- Image avec texte superposé -->
+    <div class="hero-image">
+      <div class="hero-text">
+        <h1>Immigration</h1>
+        <p>Votre avenir professionnel à l’international commence ici</p>
+      </div>
+    </div>
+
+    <!-- Texte à droite -->
+    <div class="content-text">
+      <h2>Bienvenue dans votre parcours</h2>
+      <p>
+        AIRIQ Talents vous accompagne à chaque étape de votre immigration pour étudier à l’international.
+        De la préparation des visas à l’intégration culturelle, nous simplifions vos démarches pour un départ serein vers vos rêves académiques.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    window.addEventListener('load', function() {
+      // Animation pour l'image
+      const heroImage = document.querySelector('.hero-image');
+      setTimeout(() => {
+        heroImage.classList.add('animated');
+      }, 200);
+
+      // Animation pour le texte à droite
+      const contentText = document.querySelector('.content-text');
+      setTimeout(() => {
+        contentText.classList.add('animated');
+      }, 800);
+    });
+  </script>
+</body>
+</html>
+
+
+<div class="section-immigration">
+    <h2>Section Immigration</h2>
+    <p class="intro-text">L’aventure internationale avec AIRIQ Talents commence par une transition en douceur grâce à notre accompagnement dédié dans vos démarches d’immigration. Nous savons que partir étudier à l’étranger peut sembler intimidant, mais avec AIRIQ, chaque étape est simplifiée pour vous ouvrir les portes de votre futur académique.</p>
+    <ul class="advantages-list">
+        <li class="advantage-item">
+            Assistance au visa d’étudiant : AIRIQ vous guide dans la préparation de votre dossier de visa.
+            <span class="toggle-button" onclick="toggleDetails(this)">Voir plus</span>
+            <div class="advantage-details">Nous coordonnons avec les ambassades ou consulats pour accélérer les procédures (lettre d’acceptation, justificatifs financiers, formulaires).</div>
+        </li>
+        <li class="advantage-item">
+            Passeport et documents officiels : Nous vous assistons pour obtenir ou renouveler votre passeport.
+            <span class="toggle-button" onclick="toggleDetails(this)">Voir plus</span>
+            <div class="advantage-details">Nous vérifions que tous vos documents (certificats, traductions) respectent les exigences des pays d’accueil, comme le Canada.</div>
+        </li>
+        <li class="advantage-item">
+            Conseils sur les réglementations : AIRIQ vous fournit des informations claires et actualisées.
+            <span class="toggle-button" onclick="toggleDetails(this)">Voir plus</span>
+            <div class="advantage-details">Que ce soit pour comprendre les lois d’immigration ou les droits des étudiants internationaux, pour une arrivée sereine.</div>
+        </li>
+        <li class="advantage-item">
+            Soutien en cas de complications : Notre réseau d’experts est là pour vous conseiller.
+            <span class="toggle-button" onclick="toggleDetails(this)">Voir plus</span>
+            <div class="advantage-details">Si des imprévus surviennent (délais, refus de visa), nous trouvons des solutions rapides pour ne pas freiner votre départ.</div>
+        </li>
+        <li class="advantage-item">
+            Préparation culturelle : Participez à nos séances d’orientation avant votre envol.
+            <span class="toggle-button" onclick="toggleDetails(this)">Voir plus</span>
+            <div class="advantage-details">Découvrez les normes culturelles et administratives du pays hôte pour vous sentir prêt à cette nouvelle étape.</div>
+        </li>
+    </ul>
+    <p class="conclusion">Avec AIRIQ Talents, l’immigration devient une porte ouverte vers vos rêves, et non un obstacle. Confiez-nous vos démarches, et partez l’esprit léger vers votre destination internationale ! ✈️🌟</p>
+</div>
+
+<style>
+    .section-immigration {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        transition: all 0.6s ease;
+        background: linear-gradient(45deg, #ff00ff, #00ffff, #ff4500);
+        color: #fff;
+        position: relative;
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    .section-immigration.animated {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    h2 {
+        color: #ffeb3b;
+        text-align: center;
+        font-size: 2em;
+        margin-bottom: 20px;
+        font-family: 'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif;
+    }
+    .intro-text {
+        text-align: center;
+        font-style: italic;
+        margin-bottom: 20px;
+        font-family: 'Papyrus', 'Fantasy', sans-serif;
+    }
+    .advantages-list {
+        list-style-type: none;
+        padding: 0;
+    }
+    .advantage-item {
+        margin-bottom: 15px;
+        padding-left: 30px;
+        position: relative;
+        overflow: hidden;
+    }
+    .advantage-item::before {
+        content: "🌟";
+        position: absolute;
+        left: 0;
+        color: #ffeb3b;
+        transition: transform 0.3s ease;
+    }
+    .advantage-details {
+        max-height: 0;
+        opacity: 0;
+        transition: max-height 0.3s ease, opacity 0.3s ease;
+        padding-left: 20px;
+        font-size: 0.9em;
+        color: #fff;
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 5px;
+    }
+    .advantage-item.active .advantage-details {
+        max-height: 100px;
+        opacity: 1;
+    }
+    .advantage-item.active::before {
+        transform: scale(1.2);
+    }
+    .toggle-button {
+        cursor: pointer;
+        color: #ffeb3b;
+        text-decoration: underline;
+        margin-left: 10px;
+        font-size: 0.9em;
+        font-family: 'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif;
+        transition: all 0.3s ease;
+    }
+    .toggle-button:hover {
+        color: #fff;
+        transform: scale(1.1);
+        text-shadow: 0 0 5px #fff, 0 0 10px #ffeb3b;
+        text-decoration: none;
+    }
+    .conclusion {
+        text-align: center;
+        font-style: italic;
+        margin-top: 20px;
+        font-family: 'Papyrus', 'Fantasy', sans-serif;
+    }
+</style>
+
+<script>
+    window.addEventListener('load', function() {
+        const section = document.querySelector('.section-immigration');
+        setTimeout(() => {
+            section.classList.add('animated');
+        }, 100); // Délai pour un effet visible
+    });
+
+    function toggleDetails(button) {
+        const item = button.parentElement;
+        const details = item.querySelector('.advantage-details');
+        item.classList.toggle('active');
+        button.textContent = item.classList.contains('active') ? 'Voir moins' : 'Voir plus';
+    }
+</script>
+  
+  </div>
+<section id="regroupement-familial" style="padding:80px 20px; background: linear-gradient(135deg, #ffe6e6, #fff5f5); text-align:center; font-family: 'Georgia', serif;">
+  <div style="max-width:900px; margin:auto;">
+    <h2 style="color:#ff3300; font-size:42px; margin-bottom:20px; font-weight:bold; font-family: 'Courier New', Courier, monospace;">
+      Regroupement familial : faites venir vos proches
+    </h2>
+    <p style="font-size:20px; color:#444; line-height:1.6;">
+      Assurez une arrivée fluide pour vos proches grâce à notre accompagnement professionnel et personnalisé, couvrant toutes les démarches d’immigration avec expertise et soin.
+    </p>
+  </div>
+
+  <div class="permis-travail-section">
+  <h2>Permis de Travail : Votre Clé d’Entrée au Marché Canadien avec AIRIQ Talents</h2>
+  <p>Pour travailler légalement au Canada, un permis de travail est indispensable. Chez <strong>AIRQ Talents</strong>, nous vous accompagnons à chaque étape pour obtenir le vôtre, en simplifiant les démarches et en maximisant vos chances de succès. Que vous soyez un professionnel qualifié, un talent en tech ou un chercheur d’emploi expérimenté, notre expertise en immigration vous guide vers une intégration fluide sur le marché du travail canadien.</p>
+  
+  <p><strong>Nous vous aidons à :</strong></p>
+  <ul>
+    <li><strong>Choisir le bon type de permis</strong> : Fermé (lié à un employeur spécifique), ouvert (flexible pour changer d’emploi), ou intra-entreprise (pour les transferts internes). Nous évaluons votre profil pour recommander l’option idéale, comme le Permis de Travail Temporaire (PTT) via le Programme des Travailleurs Étrangers Temporaires (PTET) ou le Global Talent Stream pour un traitement accéléré.</li>
+    <li><strong>Maximiser vos chances d’acceptation</strong> : Conseils personnalisés adaptés à votre parcours professionnel, avec une revue complète de votre dossier (CV, lettre de motivation, preuves de compétences). Notre taux de succès dépasse 95 % grâce à des stratégies sur mesure, incluant la préparation pour les Évaluations d’Impact sur le Marché du Travail (EIMT).</li>
+  </ul>
+  
+  <h3>Étapes Clés pour Obtenir Votre Permis de Travail avec AIRIQ Talents</h3>
+  <table class="etapes-table">
+    <thead>
+      <tr>
+        <th>Étape</th>
+        <th>Description</th>
+        <th>Soutien AIRIQ Talents</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1. Évaluation Initiale</td>
+        <td>Analyse de votre profil (expérience, compétences, offre d’emploi).</td>
+        <td>Consultation gratuite pour identifier le meilleur programme (ex. : Express Entry ou PNP).</td>
+      </tr>
+      <tr>
+        <td>2. Préparation du Dossier</td>
+        <td>Rassemblement des documents (passeport, preuves linguistiques, EIMT si requis).</td>
+        <td>Assistance pour les traductions, formulaires IRCC et optimisation pour éviter les refus courants.</td>
+      </tr>
+      <tr>
+        <td>3. Soumission et Suivi</td>
+        <td>Dépôt en ligne via le portail IRCC, avec suivi en temps réel.</td>
+        <td>Représentation par nos consultants agréés CICC pour accélérer le processus (jusqu’à 2 semaines via Global Talent Stream).</td>
+      </tr>
+      <tr>
+        <td>4. Après-Approbation</td>
+        <td>Intégration : Recherche d’emploi, adaptation culturelle, extension si needed.</td>
+        <td>Coaching post-arrivée, connexions avec employeurs canadiens et soutien pour la résidence permanente.</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <h3>Avantages Exclusifs avec AIRIQ Talents</h3>
+  <table class="avantages-table">
+    <thead>
+      <tr>
+        <th>Avantage</th>
+        <th>Détails</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Rapidité</strong></td>
+        <td>Traitement prioritaire pour les talents qualifiés ; obtenez votre permis en 2-4 semaines.</td>
+      </tr>
+      <tr>
+        <td><strong>Personnalisation</strong></td>
+        <td>Plans adaptés à votre secteur (IT, santé, ingénierie) pour booster votre employabilité.</td>
+      </tr>
+      <tr>
+        <td><strong>Garantie de Satisfaction</strong></td>
+        <td>Remboursement partiel si refus non imputable à votre dossier ; support 24/7.</td>
+      </tr>
+      <tr>
+        <td><strong>Coûts Transparents</strong></td>
+        <td>Frais fixes sans surprises ; éligible aux subventions gouvernementales pour immigrants.</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <p><strong>Contactez AIRIQ Talents dès aujourd’hui</strong> pour une consultation gratuite et transformez votre carrière au Canada. Ensemble, déverrouillons les portes du succès professionnel !</p>
+</div>
+
+<style>
+  .permis-travail-section { max-width: 800px; margin: 0 auto; padding: 20px; font-family: Arial, sans-serif; }
+  .permis-travail-section h2 { color: #005B99; } /* Couleur bleu professionnel pour le titre */
+  .etapes-table, .avantages-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+  .etapes-table th, .etapes-table td, .avantages-table th, .avantages-table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+  .etapes-table th, .avantages-table th { background-color: #f2f2f2; font-weight: bold; }
+  .etapes-table { font-size: 14px; }
+</style>
+
+<div class="installation-integration-section">
+  <h2>Services d’Installation et d’Intégration au Canada</h2>
+  <p>Nos services sont conçus pour garantir une installation fluide, une intégration sur mesure et un accompagnement continu pour vous et vos proches, afin de faciliter votre nouvelle vie au Canada avec sérénité et succès.</p>
+  
+  <div class="services-grid">
+    <div class="service-item">
+      <h3>Arrivée Simplifiée</h3>
+      <p>Nous vous accompagnons dans toutes les démarches initiales (logement, inscriptions, services essentiels) pour une installation rapide et sans stress.</p>
+    </div>
+    <div class="service-item">
+      <h3>Intégration Personnalisée</h3>
+      <p>Nous adaptons notre accompagnement à votre profil, vos objectifs professionnels et vos besoins culturels pour une transition harmonieuse.</p>
+    </div>
+    <div class="service-item">
+      <h3>Soutien Continu</h3>
+      <p>Une assistance dédiée pour répondre à vos questions et résoudre tout défi lié à votre intégration, disponible 24/7.</p>
+    </div>
+    <div class="service-item">
+      <h3>Suivi et Réussite à Long Terme</h3>
+      <p>Nous assurons un suivi personnalisé pour optimiser votre adaptation et vous connecter aux opportunités professionnelles et communautaires au Canada.</p>
+    </div>
+  </div>
+  
+  <p><strong>Contactez AIRIQ Talents dès aujourd’hui</strong> pour une consultation gratuite et commencez votre nouvelle vie au Canada avec confiance !</p>
+</div>
+
+<style>
+  .installation-integration-section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+  }
+  
+  .installation-integration-section h2 {
+    color: #005B99; /* Bleu professionnel */
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+  }
+  
+  .installation-integration-section p {
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+  }
+  
+  .service-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  
+  .service-item:hover {
+    transform: translateY(-5px); /* Effet de soulèvement au survol */
+    background-color: #e6f0fa; /* Fond bleu clair au survol */
+  }
+  
+  .service-item h3 {
+    color: #005B99;
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .service-item p {
+    color: #555;
+    font-size: 14px;
+    margin: 0;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 600px) {
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+<section id="conseils-immigration" style="padding:80px 20px; background:#f9f9f9; text-align:center; font-family:Arial, sans-serif;">
+  <div style="max-width:1000px; margin:auto;">
+
+    <!-- Titre -->
+    <h2 style="color:#8B0000; font-size:36px; margin-bottom:40px; font-weight:bold;">Stratégies pour une immigration réussie avec AIRIQ Talents</h2>
+
+    <!-- Points -->
+    <div style="display:flex; flex-wrap:wrap; gap:30px; justify-content:space-between; margin-bottom:50px;">
+      
+      <div class="animated-item" style="flex:1 1 calc(33% - 20px); background:#fff; padding:25px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.1); min-width:250px;">
+        <h3 style="font-size:22px; color:#8B0000; margin-bottom:10px;">📄 Préparer ses documents</h3>
+        <p style="font-size:16px; color:#444;">Compilez et traduisez avec soin l’ensemble de vos documents (CV, diplômes, certificats) pour garantir un dossier complet et conforme.</p>
+      </div>
+
+      <div class="animated-item" style="flex:1 1 calc(33% - 20px); background:#fff; padding:25px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.1); min-width:250px;">
+        <h3 style="font-size:22px; color:#8B0000; margin-bottom:10px;">🤝 Suivi professionnel</h3>
+        <p style="font-size:16px; color:#444;">Bénéficiez de l’expertise de nos consultants agréés et de nos services personnalisés pour optimiser vos chances de succès.</p>
+      </div>
+
+      <div style="flex:1 1 calc(33% - 20px); background:#fff; padding:25px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.1); min-width:250px;">
+        <h3 style="font-size:22px; color:#8B0000; margin-bottom:10px;">🌐 S’informer sur le pays</h3>
+        <p style="font-size:16px; color:#444;">Familiarisez-vous avec le marché du travail, la culture canadienne et les réglementations locales pour une intégration harmonieuse et efficace.</p>
+      </div>
+
+    </div>
+
+    <!-- Bouton retour -->
+    <a href="index.html" class="return-button">Revenir à la page d’accueil</a>
+
+  </div>
+</section>
+
+<style>
+  .animated-item {
+    transition: transform 0.3s ease, background-color 0.3s ease; /* Transition fluide pour les cases */
+  }
+  
+  .animated-item:hover {
+    transform: translateY(-5px); /* Soulèvement au survol */
+    background-color: #f0f4f8; /* Fond gris-bleu clair au survol */
+  }
+  
+  .return-button {
+    display: inline-block;
+    background: #8B0000;
+    color: #fff;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease; /* Transition fluide pour le bouton */
+  }
+  
+  .return-button:hover {
+    background-color: #005B99; /* Bleu au survol */
+  }
+</style>
+
+</body>
+</html>

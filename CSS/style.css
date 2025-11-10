@@ -1,0 +1,215 @@
+/* ==========================
+   Styles globaux pour le body
+   ========================== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* ==========================
+   Header / Navigation
+   Correspond à : <header> ... </header> dans HTML
+   ========================== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #6ad1a3e3;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo et nom dans le header : <a class="brand"> ... </a> */
+.brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand img {  /* logo */
+  height: 60px;
+}
+
+.brand span {  /* texte "talents" */
+  font-size: 22px;
+  font-weight: bold;
+  color: #005baa;
+  margin-left: 0px;
+}
+
+/* Menu de navigation : <nav><ul><li>...</li></ul></nav> */
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {  /* chaque item de menu */
+  margin-left: 25px;
+}
+
+nav ul li a {  /* lien du menu */
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s, border-bottom 0.3s;
+  padding-bottom: 2px;
+}
+
+nav ul li a:hover {  /* effet au survol du menu */
+  color: #005baa;
+  border-bottom: 2px solid #005baa;
+}
+
+/* ==========================
+   Hero Section
+   Correspond à : <section class="hero"> ... </section>
+   ========================== */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.hero img {  /* image de fond */
+  width: 100%;
+  height: 80vh;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.hero .overlay {  /* couche semi-transparente sur l'image */
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.2);
+  z-index: 0;
+}
+
+/* Texte défilant dans le hero : <div class="marquee"><span>...</span></div> */
+.marquee {
+  white-space: nowrap;
+  animation: defile 15s linear infinite;
+  position: relative;
+  z-index: 1; /* texte au-dessus de l'image */
+}
+
+.marquee span {
+  font-family: Arial, sans-serif;
+  font-size: 48px;
+  font-weight: bold;
+  color: white;
+  padding: 10px 20px;
+}
+
+@keyframes defile {  /* animation pour texte défilant */
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ==========================
+   Section texte + image
+   Correspond à : <section class="texte-image"> ... </section>
+   ========================== */
+.texte-image {
+  display: flex;
+  max-width: 1200px;
+  margin: 40px auto;
+  gap: 30px;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.texte {  /* texte de gauche */
+  flex: 1;
+  padding: 20px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #222;
+}
+
+.texte p {  /* chaque paragraphe */
+  margin-bottom: 14px;
+  word-spacing: normal;
+}
+
+.image-container {  /* image de droite */
+  flex: 1;
+  text-align: center;
+}
+
+.image-container img {
+  max-width: 120%;
+  border-radius: 10px;
+}
+
+/* ==========================
+   Bande orange défilante
+   Correspond à : <div class="bande-orange"><div class="bande-marquee"><span>...</span></div></div>
+   ========================== */
+.bande-orange {
+  background-color: rgb(154, 127, 9);
+  overflow: hidden;
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.bande-marquee {
+  white-space: nowrap;
+  display: inline-block;
+  animation: defile-orange 15s linear infinite;
+}
+
+.bande-marquee span {
+  font-weight: bold;
+  color: white;
+  padding-left: 100%;
+}
+
+@keyframes defile-orange {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ==========================
+   Responsive (mobile)
+   ========================== */
+@media (max-width: 768px) {
+  .texte-image {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .texte {
+    padding: 10px;
+    font-size: 1rem;
+  }
+
+  .image-container img {
+    width: 100%;
+    height: auto;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .marquee span {
+    font-size: 28px;
+  }
+}

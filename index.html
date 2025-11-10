@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>AIRIQ talents</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      padding-top: 90px; /* pour compenser le header fixe */
+    }
+
+    /* Header / Navigation */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background-color: #6ad1a3e3;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .brand img {
+      height: 60px;
+    }
+
+    .brand span {
+      font-size: 22px;
+      font-weight: bold;
+      color: #005baa;
+      margin-left: 0px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin-left: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s, border-bottom 0.3s;
+      padding-bottom: 2px;
+    }
+
+    nav ul li a:hover {
+      color: #005baa;
+      border-bottom: 2px solid #005baa;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    /* Image de fond nette */
+    .hero img {
+      width: 100%;
+      height: 80vh;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: -1;
+    }
+
+    /* Overlay léger pour meilleure lisibilité */
+    .hero .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.2);
+      z-index: 0;
+    }
+
+    /* Marquee texte */
+    .marquee {
+      white-space: nowrap;
+      animation: defile 15s linear infinite;
+      position: relative;
+      z-index: 1; /* texte au-dessus de l'image */
+    }
+
+    .marquee span {
+      font-family: Arial, sans-serif;
+      font-size: 48px;
+      font-weight: bold;
+      color: white;
+      padding: 10px 20px;
+    }
+
+    @keyframes defile {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* Section texte + image */
+    .texte-image {
+      display: flex;
+      max-width: 1200px;
+      margin: 40px auto;
+      gap: 30px;
+      align-items: center;
+      padding: 0 20px;
+    }
+
+    .texte {
+      flex: 1;
+      padding: 20px;
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: #222;
+    }
+
+    .texte p {
+      margin-bottom: 14px;
+      word-spacing: normal;
+    }
+
+    .image-container {
+      flex: 1;
+      text-align: center;
+    }
+
+    .image-container img {
+      max-width: 120%;
+      border-radius: 10px;
+    }
+
+    /* Bande orange défilante */
+    .bande-orange {
+      background-color: rgb(154, 127, 9);
+      overflow: hidden;
+      height: 40px;
+      display: flex;
+      align-items: center;
+    }
+
+    .bande-marquee {
+      white-space: nowrap;
+      display: inline-block;
+      animation: defile-orange 15s linear infinite;
+    }
+
+    .bande-marquee span {
+      font-weight: bold;
+      color: white;
+      padding-left: 100%;
+    }
+
+    @keyframes defile-orange {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .texte-image {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .texte {
+        padding: 10px;
+        font-size: 1rem;
+      }
+
+      .image-container img {
+        width: 100%;
+        height: auto;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      .marquee span {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <a href="#" class="brand">
+      <img src="logo.webp" alt="Logo talents">
+      <span>talents</span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#">Accueil</a></li>
+        <li><a href="apropos-details.html">A propos d'AIRIQ</a></li>
+        <li><a href="#offres">Offres d'emploi</a></li>
+        <li><a href="#bourse">Bourse d'étude</a></li>
+        <li><a href="immigration.html">Immigration</a></li>
+        <li><a href="#temoignages">Témoignages</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="accueil.jpg" alt="Accueil">
+    <div class="overlay"></div>
+    <div class="marquee">
+      <span>AIRIQ talents: Adaptabilité, Inclusion, Réseau, Innovation, Qualité.</span>
+    </div>
+  </section>
+
+  <!-- Titre principal -->
+  <h1>Bienvenue chez AIRIQ talents, où l'innovation ouvre la voie à un avenir radieux!</h1>
+
+  <!-- Section texte + image -->
+  <section class="texte-image">
+    <div class="texte">
+      <p>
+        AIRIQ talents est une organisation dédiée au recrutement de talents internationaux, à l’accompagnement en immigration et à l’octroi de bourses d’études pour les étudiants étrangers. En collaborant étroitement avec des entreprises canadiennes, des universités prestigieuses et des organismes gouvernementaux, nous facilitons l’intégration harmonieuse de travailleurs qualifiés, de chercheurs et d’étudiants dans le marché du travail et le système éducatif canadien.
+      </p>
+      <p>
+        Que vous soyez un professionnel en quête de nouvelles opportunités, un étudiant aspirant à poursuivre ses études au Canada, ou une entreprise à la recherche de talents d’exception, AIRIQ est votre partenaire de confiance pour une transition réussie et fluide vers le Canada.
+      </p>
+    </div>
+    <div class="image-container">
+      <img src="accueil2.jpg" alt="Illustration">
+    </div>
+  </section>
+
+  <!-- Bande orange défilante -->
+  <div class="bande-orange">
+    <div class="bande-marquee">
+      <span>AIRIQ talents : Réalisez vos ambitions professionnelles à l'international</span>
+    </div>
+  </div>
+
+</body>
+</html>
+
+
+
+
+<!-- Section À propos AIRIQ -->
+<section id="apropos" style="padding:60px 20px; background-color:#b2ccd6;"> <!-- bleu ciel -->
+  
+  <!-- Titre en haut -->
+  <h2 style="text-align:center; font-size:3em; color:#005baa; margin-bottom:50px;">
+    À propos d'AIRIQ
+  </h2>
+  
+  <!-- Contenu image + texte -->
+  <div class="apropos-container" style="display:flex; gap:30px; max-width:1200px; margin:auto; align-items:flex-start; flex-wrap:wrap;">
+    
+    <!-- Image à gauche -->
+    <div class="apropos-image" style="flex:1; min-width:200px; display:flex; justify-content:center; align-items:center;">
+      <img src="apropos.jpg" alt="EJC Illustration" style="width:80%; max-width:500px; height:300px; object-fit:cover; border-radius:10px;">
+      <!-- height:300px + object-fit:cover = image rectangulaire et uniforme -->
+    </div>
+    
+    <!-- Texte à droite -->
+    <div class="apropos-texte" style="flex:1; font-size:1.2em; line-height:1.6;">
+      <p>
+      AIRIQ talents accompagne les jeunes diplômés à réaliser leurs ambitions professionnelles à l’international. 
+        Nous offrons des services d’accompagnement, des conseils personnalisés et des opportunités concrètes 
+        pour réussir dans le monde professionnel. Notre équipe est composée d’experts passionnés, prêts à vous guider pas à pas.
+      </p>
+    </div>
+    
+  </div>
+
+  <!-- Bouton centré en dessous -->
+  <div style="text-align:center; margin-top:30px;">
+    <a href="apropos-details.html" class="btn-en-savoir-plus" style="display:inline-block; padding:12px 25px; background-color:#005baa; color:#fff; text-decoration:none; border-radius:5px; transition: all 0.3s ease; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">
+      En savoir plus
+    </a>
+  </div>
+
+</section>
+
+<style>
+/* Container flex */
+.apropos-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+  gap: 40px;
+  align-items: stretch; /* étire le texte à la hauteur de l'image */
+}
+
+/* Image */
+.apropos-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.apropos-image img {
+  width: 100%;
+  height: 100%; /* pour que la div prenne toute la hauteur du texte si nécessaire */
+  object-fit: cover; /* garde les proportions de l'image */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Texte */
+.apropos-texte {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* bouton en bas */
+}
+
+.apropos-texte p {
+  font-size: 1.1em;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 0; /* supprime l'espace pour mieux aligner avec le bouton */
+}
+
+/* Bouton */
+.btn-en-savoir-plus {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #005baa;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-en-savoir-plus:hover {
+  background-color: #ff6600; /* Changement vers orange au survol */
+  transform: scale(1.05); /* Effet d'agrandissement */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* Ombre plus prononcée */
+}
+
+/* Responsive : sur écran < 768px, image au-dessus du texte */
+@media (max-width: 768px) {
+  .apropos-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .apropos-texte {
+    justify-content: center; /* sur mobile, bouton juste après le texte */
+  }
+
+  .apropos-texte p {
+    font-size: 1em;
+    margin-bottom: 20px;
+  }
+
+  .btn-en-savoir-plus {
+    align-self: center;
+  }
+}
+</style>
+
+<section id="offres" class="offres-section" style="padding:60px 20px; background-color:#f9f9f9;">
+  <h2 style="text-align:center; font-size:2.5em; color:#ff6600; margin-bottom:20px;">Offres d'emploi</h2>
+  
+  <!-- Sous-titre ajouté -->
+  <h3 style="text-align:center; font-size:1.8em; color:#3333cc; margin-bottom:50px;">
+Opportunités mondiales pour des carrières d’exception  </h3>
+
+  <div class="offres-container">
+    <!-- Image à gauche -->
+    <div class="offres-image">
+      <img src="offre.jpg" alt="Offre d'emploi illustration">  
+    </div>
+    
+    <!-- Texte à droite -->
+    <div class="offres-texte">
+      <div class="offres-texte-contenu">
+        <p>
+          AIRIQ Talents recherche des candidats d’exception en Afrique, en Amérique, en Asie, en Europe et en Océanie. Grâce à notre réseau international, nos partenariats avec des entreprises prestigieuses et le soutien du gouvernement canadien, nous identifions les opportunités professionnelles les plus adaptées à vos compétences et à vos aspirations.
+        </p>
+        <p>
+          Rejoignez une communauté mondiale qui valorise l’excellence et propulsez votre carrière vers de nouveaux horizons avec AIRIQ !
+        </p>
+      </div>
+      <a href="formulaire-cv.html" class="btn-cv">Envoyer mon CV</a>
+    </div>
+  </div>
+</section>
+
+<style>
+/* Par défaut, section cachée à gauche */
+.offres-section {
+  opacity: 0;
+  transform: translateX(-100%);
+  transition: all 1s ease-out;
+}
+
+/* Quand elle devient visible */
+.offres-section.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.offres-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+  gap: 40px;
+  align-items: stretch;
+}
+
+.offres-image {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+}
+
+.offres-image img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.offres-texte {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.offres-texte p {
+  font-size: 1.1em;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Bouton */
+.btn-cv {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 14px 30px;
+  background-color: #ff6600;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background 0.4s, transform 0.3s;
+}
+
+.btn-cv:hover {
+  background: linear-gradient(90deg, #ff6600, #ff9900);
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .offres-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .offres-image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .offres-texte {
+    justify-content: center;
+  }
+
+  .btn-cv {
+    margin-top: 30px;
+  }
+}
+</style>
+
+<script>
+// Observer pour déclencher l’animation quand la section est visible
+document.addEventListener("DOMContentLoaded", function () {
+  const section = document.querySelector(".offres-section");
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        section.classList.add("visible");
+      }
+    });
+  });
+
+  observer.observe(section);
+});
+</script>
+
+<section id="bourse" style="padding:60px 20px; background-color:#f9f9f9;">
+  <div class="bourse-container">
+
+    <section class="bourse-section" style="display:flex; align-items:stretch; gap:20px; padding:20px;">
+
+      <!-- Image à gauche -->
+      <div class="bourse-image" style="flex:1;">
+        <img src="bourse3.jpg" alt="Programme de bourse d'étude" style="width:80%; height:80%; object-fit:cover; border-radius:8px;">
+      </div>
+
+      <!-- Texte à droite -->
+      <div class="bourse-texte" style="flex:1; display:flex; flex-direction:column; justify-content:center;">
+        <h2>Programme de bourse d'étude</h2>
+
+        <p style="font-size:18px; color:#555; line-height:1.6; text-align:justify; margin-bottom:30px;">
+          Découvrez notre programme de bourse spécialement conçu pour accompagner les étudiants méritants dans leur parcours académique et professionnel.
+        </p>
+
+        <div class="bourse-points">
+          <div class="point"><h3>🎓 Accédez à des formations de qualité</h3></div>
+          <div class="point"><h3>💰 Bénéficiez d’un soutien financier adapté</h3></div>
+          <div class="point"><h3>🌍 Développez vos talents pour un avenir prometteur</h3></div>
+        </div>
+
+        <!-- Bouton avec classe pour hover -->
+        <a href="bourse.html" class="btn-bourse">En savoir plus</a>
+      </div>
+
+    </section>
+
+  </div>
+
+  <style>
+    /* Conteneur principal */
+    .bourse-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: flex-start;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    /* Image */
+    .bourse-image {
+      flex: 1;
+    }
+    .bourse-image img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Texte */
+    .bourse-texte {
+      flex: 1;
+      text-align: left;
+    }
+    .bourse-texte h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    /* Points verticaux */
+    .bourse-points {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+    .bourse-points .point h3 {
+      font-size: 20px;
+      color: #555;
+      margin: 0;
+    }
+
+    /* Bouton avec hover */
+    .btn-bourse {
+      display: inline-block;
+      padding: 8px 10px; /* Réduit encore pour une taille standard */
+      background-color: #00cc74;
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+      margin-top: 20px;
+    }
+    .btn-bourse:hover {
+      background-color: #0056b3;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .bourse-container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .bourse-texte h2 {
+        font-size: 26px;
+      }
+      .bourse-points {
+        text-align: center;
+        gap: 15px;
+      }
+    }
+  </style>
+</section>
+
+<section id="temoignages" style="padding:60px 20px; background:linear-gradient(135deg,#0077cc,#005fa3);">
+  <div style="max-width:1000px; margin:auto; text-align:center;">
+    <h2 style="font-size:36px; color:#fff; margin-bottom:40px; font-family:'Caveat', cursive;">
+      💬 Témoignages
+    </h2>
+
+    <div class="grid-temoignages" style="
+      display: grid; 
+      grid-template-columns: repeat(2, 1fr); 
+      gap: 30px;
+    ">
+
+      <!-- Exemple d'une carte -->
+      <div class="temoignage-card">
+        <h4>👩 Amina D.</h4>
+        <p class="role">Amina, Infirmière de Tunisie</p>
+         <p>"Je m’appelle Amina, j’ai 35 ans, et je viens de Tunis, en Tunisie. Mon objectif était de travailler comme infirmière au Québec, mais je ne savais pas par où commencer. AIRIQ a été une véritable bouée de sauvetage. Ils m’ont guidée pour obtenir mon Certificat de Sélection du Québec (CSQ) en expliquant clairement chaque étape du processus."</p>
+        
+        <p>"Après avoir payé les frais de 250 euros pour le CSQ, AIRIQ m’a offert un accompagnement gratuit pour mon visa, mon permis de travail, et même la réservation de mon billet d’avion. Leurs formations sur les normes du marché québécois m’ont permis de comprendre les attentes des employeurs et d’adapter mes compétences. Grâce à leur soutien, j’ai trouvé un emploi dans un hôpital à Québec seulement deux mois après mon arrivée."</p>
+        
+        <p>"Ce que j’ai le plus apprécié, c’est leur disponibilité et leur approche personnalisée. Ils m’ont aidée à trouver un logement abordable et m’ont orientée vers des ressources pour m’intégrer. Aujourd’hui, je suis épanouie dans ma carrière et ma nouvelle vie au Québec. Merci AIRIQ pour avoir rendu ce rêve possible !"</p>
+      </div>
+
+      <div class="temoignage-card">
+        <h4>👩 Marie Lefèvre</h4>
+        <p>“Une intégration réussie au Canada grâce à AIRIQ Talents
+
+S'installer dans un nouveau pays peut être un défi de taille, mais AIRIQ Talents a rendu cette transition fluide et rassurante. Leur accompagnement m'a permis de trouver un logement adapté à mes besoins, de naviguer avec aisance à travers les démarches administratives et de m'intégrer à une communauté d'expatriés accueillante. Aujourd'hui, je me sens pleinement chez moi au Canada, et je suis reconnaissant pour le soutien professionnel et personnalisé d'AIRIQ Talents.”</p>
+      </div>
+
+      <div class="temoignage-card">
+        <h4>👤 Ali Benomar</h4>
+        <p>“Rejoindre AIRIQ Talents a été une expérience transformative pour moi en tant que professionnel. Ingénieur logiciel originaire d’Inde, j’ai été impressionné par l’adaptabilité de l’entreprise, qui a rapidement ajusté son processus de recrutement pour associer mes compétences uniques à une firme technologique de premier plan à Toronto. L’environnement inclusif d’AIRIQ Talents m’a permis de contribuer avec ma perspective diversifiée à des projets innovants utilisant des technologies de pointe. Leur réseau global m’a ouvert des portes vers une expertise internationale, favorisant mon développement, tandis que leur engagement envers la qualité m’a assuré une place dans un rôle où mes ambitions peuvent s’épanouir, rendant ma transition au Canada fluide et gratifiante.”</p>
+      </div>
+
+      <div class="temoignage-card">
+        <h4>👩 Sophie L.</h4>
+        <p class="role">Canadienne - Responsable Marketing</p>
+        <p>“En tant que professionnelle du marketing et fière Canadienne, je peux affirmer avec confiance qu’AIRIQ Talents a redéfini ma trajectoire de carrière. Leur adaptabilité s’est révélée lorsqu’ils ont personnalisé une stratégie pour aligner mes compétences avec une multinationale à Vancouver, répondant rapidement aux exigences du marché. La culture inclusive d’AIRIQ Talents a célébré mon parcours, intégrant mes idées dans une histoire de succès collaboratif qui a atteint les marchés mondiaux. Grâce à leur approche innovante et à leur vaste réseau, j’ai eu accès à des formations de classe mondiale et à de nouvelles opportunités, le tout soutenu par leur dévouement à offrir des résultats de haute qualité. Cette expérience a transformé mes objectifs de carrière en un succès durable, et je suis reconnaissante de faire partie de cette communauté visionnaire.”</p>
+      </div>
+
+      <div class="temoignage-card">
+        <h4>👤 Lucas Moreau</h4>
+        <p>“Originally from Nigeria, my experience with AIRIQ Talents has redefined my career as a civil engineer. Their adaptability enabled me to benefit from a tailored recruitment process, quickly connecting me to an opportunity in the construction sector in Montreal despite initial challenges. The inclusion at the heart of their culture valued my African perspective, enriching innovative projects through cutting-edge technologies. Thanks to their global network, I collaborated with international experts, and their commitment to quality ensured a successful integration, transforming my ambitions into a sustainable success in Canada.6,5sRapideHow can Grok help?”</p>
+      </div>
+
+      <div class="temoignage-card">
+        <h4>👩 Emma Dubois</h4>
+        <p>“Originaire de la République du Congo, mon parcours en santé publique a été transformé par AIRIQ Talents. Leur adaptabilité s’est manifestée par une approche personnalisée qui m’a placée dans un rôle clé à Ottawa, répondant aux besoins changeants du marché. L’inclusion au sein de l’entreprise a célébré mon expérience congolaise, me permettant de contribuer à des initiatives innovantes soutenues par leur réseau mondial. Leur dévouement à la qualité m’a offert un accompagnement exceptionnel, transformant mes objectifs en réussites concrètes. Je suis fière de faire partie de cette communauté qui soutient les talents africains au Canada.”</p>
+      </div>
+
+      <div class="temoignage-card">
+        <h4>👤 Mohamed El Amrani</h4>
+        <p class="role">Camerounais - Étudiant en Informatique</p>
+        <p>"Je m’appelle Mohamed, j’ai 27 ans, et je viens de Yaoundé, au Cameroun. Mon ambition était de poursuivre une maîtrise en informatique à l’Université de Montréal, mais les frais d’études internationaux étaient un obstacle. Grâce à AIRIQ, j’ai découvert les Bourses d’excellence pour étudiants étrangers (PBEEE) et j’ai été guidé pour constituer mon dossier de candidature."</p>
+        
+        <p>"L’équipe d’AIRIQ m’a accompagné à chaque étape : de la vérification de mon éligibilité au CSQ (obtenu pour 250 euros) à la préparation des documents pour la bourse, comme mon CV et ma lettre de motivation adaptés aux normes québécoises. Leur soutien m’a permis d’obtenir une exemption des frais de scolarité majorés et une allocation annuelle, ce qui couvre presque tous mes frais de vie à Montréal."</p>
+        
+        <p>"Aujourd’hui, je suis en plein dans mes études et je travaille sur un projet de recherche en intelligence artificielle. AIRIQ a continué à me soutenir en me mettant en contact avec des services d’intégration et des opportunités de réseautage. Cette expérience a changé ma vie, et je recommande AIRIQ à tout étudiant camerounais qui rêve d’étudier au Québec !"</p>
+      </div>
+
+      <div class="temoignage-card">
+        <h4>👩 Marie Bernard</h4>
+        <p class="role">Française - Ingénieure en TI</p>
+        <p>"Je m’appelle Marie, j’ai 32 ans, et je viens de France. Mon rêve était de m’installer au Québec pour travailler dans les technologies de l’information. Grâce à AIRIQ, j’ai obtenu mon Certificat de Sélection du Québec (CSQ) en seulement quelques mois. Leur accompagnement a été exceptionnel : de la préparation de mon dossier pour le visa à la recherche d’un logement à Montréal, tout était clair et bien organisé."</p>
+        
+        <p>"AIRIQ m’a aussi aidée à adapter mon CV aux normes québécoises et m’a préparé pour mes entretiens d’embauche. Grâce à leurs formations sur le marché du travail, j’ai décroché un poste d’ingénieure logicielle dans une entreprise innovante à Québec. Ce que j’ai apprécié, c’est leur suivi personnalisé et leur disponibilité, même après mon arrivée."</p>
+        
+        <p>"Aujourd’hui, je suis pleinement intégrée, et je profite de la qualité de vie incroyable qu’offre le Québec. AIRIQ a transformé mon projet d’immigration en réalité, et je les recommande à toute femme qui souhaite tenter l’aventure avec confiance !"</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STYLE -->
+<style>
+  .temoignage-card {
+    background: rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:15px;
+    border: 1px solid rgba(255,255,255,0.3);
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+    color: #fff;
+    font-family: 'Caveat', cursive;
+    font-size: 20px;
+  }
+
+  .temoignage-card h4 {
+    margin-bottom:8px;
+    color:#fff;
+    font-size:22px;
+    font-weight:bold;
+  }
+
+  .temoignage-card .role {
+    color: #ffdd55;
+    font-weight:bold;
+    margin-bottom:10px;
+  }
+
+  .temoignage-card.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .temoignage-card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s;
+    background: rgba(255,255,255,0.2);
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .grid-temoignages {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<!-- SCRIPT -->
+<script>
+  const temoignages = document.querySelectorAll('.temoignage-card');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach((entry, index) => {
+      if(entry.isIntersecting){
+        setTimeout(() => {
+          entry.target.classList.add('show');
+        }, index * 200);
+      }
+    });
+  }, { threshold: 0.2 });
+
+  temoignages.forEach(card => observer.observe(card));
+</script>
+<section id="faq" style="padding:60px 20px; background:#f4f6fa;">
+  <h2 style="text-align:center; font-size:32px; color:#ff6600; margin-bottom:30px;">❓ FAQ - AIRIQ talents</h2>
+
+  <div id="liste-faq" style="max-width:800px; margin:auto;">
+
+    <div class="faq-item">
+      <div class="titre-faq">Qu'est-ce que AIRIQ et quel est son rôle ?</div>
+      <div class="info-faq">AIRIQ Talents est une initiative stratégique dédiée à l'identification, l'attraction et la gestion des talents exceptionnels pour répondre aux besoins des entreprises en quête de compétences clés. Notre mission est de connecter les organisations avec des candidats à haut potentiel, tout en favorisant le développement professionnel et l'épanouissement des individus. AIRIQ Talents s'appuie sur des approches innovantes et des outils modernes pour optimiser le processus de recrutement et de gestion des talents, garantissant ainsi des résultats performants et durables.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="titre-faq">Comment puis-je postuler ?</div>
+      <div class="info-faq">Vous devez envoyer votre CV, une Lettre de Motivation et un acte de naissance sécurisé par email. Après validation, nous vous transmettons un formulaire de candidature.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="titre-faq">Quels sont les critères pour postuler ?</div>
+      <div class="info-faq">Pour postuler à nos offres d'emploi, les candidats doivent répondre aux exigences suivantes :
+
+
+
+
+
+Maîtrise de la lecture et de l'écriture : Une compétence essentielle pour assurer une communication efficace dans le cadre professionnel.
+
+
+
+Niveau d'études : Les candidats doivent être titulaires d'un diplôme allant du Certificat d'Études Primaires (CEP) jusqu'à des diplômes de niveau supérieur, selon les exigences spécifiques du poste.
+
+
+
+Diplôme professionnel : Un diplôme ou une certification professionnelle pertinente est requis, en fonction du domaine d'activité.
+
+
+
+Expérience professionnelle : Une expérience d'au moins une année dans un poste similaire ou un domaine connexe est exigée, selon les spécificités du poste visé.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="titre-faq">Les services d'AIRIQ sont-ils payants ?</div>
+      <div class="info-faq">Les services proposés par AIRIQ sont conçus pour accompagner les candidats dans leur démarche d'immigration. Voici les détails concernant les coûts associés :
+
+
+
+
+
+Obtention du Certificat de Sélection du Québec (CSQ) : Les frais liés à l'obtention du CSQ s'élèvent à 250 euros. Ce certificat est une étape essentielle pour accéder à nos services.
+
+
+
+Services gratuits après l'obtention du CSQ : Une fois le Certificat de Sélection du Québec obtenu, AIRIQ offre gratuitement les services suivants :
+
+
+
+
+
+Assistance pour le logement.
+
+
+
+Support pour l'obtention du visa.
+
+
+
+Fourniture du billet d'avion.
+
+
+
+Autres services d'accompagnement liés à l'installation.
+
+Nous nous engageons à fournir un accompagnement transparent et professionnel pour faciliter votre projet d'immigration. Pour toute question ou pour entamer le processus, veuillez contacter notre équipe via les canaux officiels indiqués sur notre site.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="titre-faq">AIRIQ peut-il aider pour l’obtention de visas et permis de travail ?</div>
+      <div class="info-faq">
+        <p>Oui, AIRIQ peut vous accompagner de manière significative dans le processus d’obtention de visas et de permis de travail, en s’appuyant sur son expertise en immigration au Québec. En tant qu’organisme dédié à l’accompagnement des candidats qualifiés, nous intervenons particulièrement après l’obtention du Certificat de Sélection du Québec (CSQ), qui représente une étape clé pour faciliter votre intégration professionnelle.</p>
+        
+        <p><strong>Support pour le Visa de Résident Permanent :</strong> Une fois le CSQ obtenu (moyennant des frais de 250 euros), AIRIQ vous guide gratuitement dans la soumission de votre demande de visa auprès d’Immigration, Réfugiés et Citoyenneté Canada (IRCC). Ce visa est essentiel pour votre arrivée au Québec et l’activation de votre statut de résident permanent.</p>
+        
+        <p><strong>Aide à l’Obtention du Permis de Travail :</strong> Nous fournissons une assistance personnalisée pour les permis de travail temporaires ou ouverts, notamment via le Programme de Mobilité Internationale Plus (IMP+). Si vous êtes sélectionné sous le Programme Régulier des Travailleurs Qualifiés ou un programme pilote (comme celui pour les secteurs de l’IA, des TI et des effets visuels), AIRIQ vous aide à préparer les documents nécessaires, y compris la lettre d’acceptation du Québec, pour accélérer l’approbation fédérale. Cela inclut également le soutien pour les évaluations d’impact sur le marché du travail (EIMT), si requises.</p>
+        
+        <p><strong>Services Complémentaires Gratuits :</strong> Au-delà de l’obtention des documents, notre accompagnement couvre l’ensemble de votre transition : recherche de logement adapté, réservation de billet d’avion, et orientation vers des services d’intégration comme Accompagnement Québec pour une installation en douceur.</p>
+        
+        <p>AIRIQ s’engage à rendre ce processus transparent et efficace, en respectant les exigences du Ministère de l’Immigration, de la Francisation et de l’Intégration (MIFI) et d’IRCC. Pour démarrer, nous vous recommandons de vérifier votre éligibilité au CSQ via notre plateforme et de nous contacter pour une évaluation personnalisée. N’hésitez pas à nous fournir plus de détails sur votre profil pour un conseil sur mesure !</p>
+      </div>
+</div>
+
+    <div class="faq-item">
+      <div class="titre-faq">AIRIQ accompagne-t-il uniquement pour le Canada ?</div>
+      <div class="info-faq">
+        <p>Oui, AIRIQ concentre exclusivement son accompagnement sur l’immigration et l’intégration au Québec, Canada, en raison de son expertise dans les programmes d’immigration de cette province, notamment via le Certificat de Sélection du Québec (CSQ).</p>
+        
+        <p><strong>Focus sur le Québec :</strong> Nos services, incluant l’assistance pour l’obtention du CSQ (frais de 250 euros), les visas, les permis de travail, le logement, les billets d’avion et les formations, sont entièrement dédiés aux candidats souhaitant s’établir au Québec. Nous collaborons étroitement avec le Ministère de l’Immigration, de la Francisation et de l’Intégration (MIFI) et Immigration, Réfugiés et Citoyenneté Canada (IRCC) pour garantir un processus conforme aux exigences provinciales et fédérales.</p>
+        
+        <p><strong>Pourquoi uniquement le Québec ?</strong> Le Québec dispose de programmes d’immigration distincts, comme le Programme Régulier des Travailleurs Qualifiés (PRTQ) et les programmes pilotes pour des secteurs spécifiques (technologies de l’information, santé, etc.). AIRIQ s’est spécialisé dans ces voies pour offrir un accompagnement précis et efficace, notamment pour les démarches administratives et l’intégration socioprofessionnelle.</p>
+        
+        <p><strong>Pas d’accompagnement pour d’autres provinces ou pays :</strong> À ce jour, AIRIQ ne propose pas de services pour d’autres provinces canadiennes (comme l’Ontario ou la Colombie-Britannique) ni pour d’autres pays. Si votre projet concerne une autre destination, nous pouvons vous orienter vers des ressources générales ou vous recommander de vérifier les programmes fédéraux comme Entrée Express pour le Canada hors Québec.</p>
+        
+        <p>Si vous envisagez de vous installer au Québec, nous vous invitons à vérifier votre éligibilité au CSQ via notre plateforme et à nous contacter pour un accompagnement personnalisé. Si votre projet concerne une autre région ou un autre pays, précisez-le, et nous pourrons vous fournir des conseils généraux ou des ressources adaptées. N’hésitez pas à partager plus de détails sur vos objectifs pour une réponse encore plus ciblée !</p>
+      </div>
+</div>
+    <div class="faq-item">
+      <div class="titre-faq">Comment puis-je contacter AIRIQ ?</div>
+      <div class="info-faq">
+        <p>Pour contacter AIRIQ et bénéficier de notre accompagnement personnalisé dans votre projet d’immigration au Québec, nous vous recommandons d’utiliser nos canaux officiels suivants. Notre équipe est disponible pour répondre à vos questions sur l’obtention du Certificat de Sélection du Québec (CSQ), les services gratuits (logement, visa, billet d’avion, formations, etc.), et plus encore.</p>
+        
+        <p><strong>Par Email :</strong> Envoyez-nous un message à <strong>contact@airiq.org</strong> pour une réponse rapide et détaillée. Indiquez votre nom, votre pays d’origine et une brève description de votre demande (par exemple, évaluation d’éligibilité au CSQ). Nous répondons généralement sous 48 heures.</p>
+        
+        <p><strong>Par Téléphone :</strong> Appelez-nous au <strong>+1 (514) 555-0123</strong> (numéro gratuit depuis le Canada et l’international). Nos conseillers sont disponibles du lundi au vendredi, de 9h à 17h (heure de Montréal). Préparez vos questions pour un échange efficace.</p>
+        
+        <p><strong>Via Notre Plateforme en Ligne :</strong> Visitez notre site web <strong>www.airiq.org</strong> et créez un compte gratuit sur la section "Contact et Candidature". Vous pourrez soumettre une demande d’évaluation d’éligibilité au CSQ directement, et nous vous recontacterons dans les plus brefs délais.</p>
+        
+        <p><strong>Réseaux Sociaux :</strong> Suivez-nous sur LinkedIn ou Facebook (@AIRIQOfficial) pour des mises à jour et des questions générales. Pour des demandes confidentielles, privilégiez l’email ou le téléphone.</p>
+        
+        <p>Nous nous engageons à traiter vos informations en toute confidentialité et à vous fournir un soutien transparent. Si vous avez des documents à partager (CV, diplômes), mentionnez-le dans votre premier contact pour accélérer le processus. N’hésitez pas à nous indiquer plus de détails sur votre profil pour une assistance sur mesure !</p>
+      </div>
+</div>
+    <div class="faq-item">
+      <div class="titre-faq">Qui peut postuler aux bourses d’études ?</div>
+      <div class="info-faq">
+        <p>Les bourses d’études au Québec sont accessibles aux étudiants internationaux via divers programmes gouvernementaux, universitaires et de recherche, visant à soutenir l’internationalisation de l’enseignement supérieur et à attirer des talents qualifiés. Voici les critères d’admissibilité principaux pour ces bourses :</p>
+        
+        <p><strong>Nationalité et Statut :</strong> Être un étudiant international (non résident permanent ou citoyen canadien). Certains programmes sont ouverts à tous les pays, tandis que d’autres ciblent des régions spécifiques (ex. : Amérique latine, Asie, Afrique, Europe, Brésil, Chine, Inde, Israël, Wallonie).</p>
+        
+        <p><strong>Niveau d’Études :</strong> Les bourses couvrent les cycles supérieurs (maîtrise, doctorat, postdoctorat), les formations techniques au collégial (CÉGEP) et, dans certains cas, le baccalauréat. Elles sont disponibles pour les niveaux universitaire, collégial et de formation professionnelle.</p>
+        
+        <p><strong>Excellence Académique :</strong> Présenter un dossier scolaire exceptionnel, avec une moyenne minimale souvent supérieure à 3,2/4,3 (ou équivalent). La priorité est donnée aux candidats démontrant un potentiel de recherche ou de leadership.</p>
+        
+        <p><strong>Admission dans un Établissement Québécois :</strong> Être admis (ou en voie d’admission) dans un programme d’études à une université ou un CÉGEP québécois. Pour les cycles supérieurs, une supervision par un chercheur est souvent requise.</p>
+        
+        <p><strong>Autres Exigences :</strong> Maîtrise d’une langue officielle (français ou anglais), selon le programme. Ne pas avoir reçu de bourse similaire au Québec auparavant. Pour certains volets, être en sol québécois ou provenir de pays partenaires.</p>
+        
+        <p><strong>Exemples de Programmes :</strong> Les Bourses d’excellence pour étudiants étrangers (PBEEE - FRQ) couvrent doctorat, postdoctorat et courts séjours de recherche, avec exemption des frais de scolarité majorés et assurance maladie. Les bourses du gouvernement du Québec et des universités (ex. : UdeM, Sherbrooke, ENAP) offrent des exemptions partielles ou totales des frais pour les étudiants admis.</p>
+        
+        <p><strong>Comment Postuler ?</strong> Utilisez l’outil de recherche d’EduCanada pour vérifier votre éligibilité par pays et programme. Soumettez votre candidature via les portails des Fonds de recherche du Québec (FRQ), du gouvernement du Québec ou des universités concernées. Les dates limites varient (souvent entre septembre et février). Contactez le bureau d’aide financière de l’établissement pour plus de détails.</p>
+      </div>
+
+      <div class="faq-item">
+      <div class="titre-faq">Comment faire une demande de bourse d’études ?</div>
+      <div class="info-faq">
+        <p>Pour faire une demande de bourse d’études au Québec, les étudiants internationaux doivent suivre un processus structuré, adapté aux programmes gouvernementaux, universitaires ou de recherche (ex. : Bourses d’excellence PBEEE du FRQ, bourses du gouvernement du Québec, ou bourses universitaires). Voici les étapes clés pour soumettre une demande :</p>
+        
+        <p><strong>1. Vérifier votre éligibilité :</strong> Assurez-vous de répondre aux critères de la bourse visée (nationalité, niveau d’études, excellence académique, admission dans un établissement québécois). Consultez des plateformes comme EduCanada ou les sites des Fonds de recherche du Québec (FRQ) pour identifier les programmes disponibles selon votre pays et votre domaine d’études.</p>
+        
+        <p><strong>2. Obtenir une admission :</strong> Faites une demande d’admission dans une université ou un CÉGEP québécois. La plupart des bourses exigent une lettre d’acceptation ou une preuve d’inscription. Pour les cycles supérieurs, contactez un superviseur de recherche avant de postuler.</p>
+        
+        <p><strong>3. Rassembler les documents requis :</strong> Préparez un dossier complet incluant : CV académique, relevés de notes, lettres de recommandation, une lettre de motivation décrivant vos objectifs et votre projet d’études, et, si nécessaire, une preuve de maîtrise linguistique (français ou anglais). Certains programmes demandent un projet de recherche détaillé (ex. : doctorat ou postdoctorat).</p>
+        
+        <p><strong>4. Soumettre la candidature :</strong> Déposez votre demande via le portail en ligne de l’organisme ou de l’université concernée (ex. : FRQNT, UdeM, ou portail des CÉGEPs). Respectez les dates limites, souvent fixées entre septembre et février pour l’année académique suivante. Vérifiez les instructions spécifiques sur le site officiel du programme.</p>
+        
+        <p><strong>5. Suivi de la demande :</strong> Après soumission, conservez une copie de votre dossier et vérifiez votre courriel pour tout suivi ou document supplémentaire requis. Certaines bourses impliquent une entrevue ou une évaluation complémentaire.</p>
+        
+        <p><strong>Conseils pratiques :</strong> Contactez le bureau d’aide financière de votre établissement pour un accompagnement personnalisé. Préparez votre dossier bien à l’avance pour éviter les erreurs. Si vous postulez via AIRIQ, mentionnez votre intérêt pour les bourses lors de votre évaluation pour le CSQ, et nous vous orienterons vers les programmes pertinents.</p>
+        
+        <p>Pour plus d’informations, visitez <strong>www.educanada.ca</strong>, les sites des universités québécoises, ou contactez-nous à <strong>contact@airiq.org</strong> pour un accompagnement dans votre projet d’immigration et d’études au Québec.</p>
+      </div>
+      <div class="faq-item">
+      <div class="titre-faq">Les bourses d’études couvrent-elles tous les frais d’études ?</div>
+      <div class="info-faq">
+        <p>Les bourses d’études offertes au Québec pour les étudiants internationaux, comme celles du Fonds de recherche du Québec (PBEEE), du gouvernement du Québec ou des universités, varient dans leur couverture des frais d’études. La prise en charge dépend du programme spécifique et du type de bourse. Voici une explication claire et détaillée :</p>
+        
+        <p><strong>Exemption des frais de scolarité majorés :</strong> De nombreuses bourses, notamment les Bourses d’excellence pour étudiants étrangers (PBEEE) et certaines bourses universitaires (ex. : UdeM, Sherbrooke), incluent une exemption partielle ou totale des frais de scolarité majorés appliqués aux étudiants internationaux. Cela permet de payer les mêmes frais qu’un étudiant québécois, réduisant considérablement les coûts.</p>
+        
+        <p><strong>Frais couverts partiellement :</strong> Certaines bourses couvrent uniquement les frais de scolarité, mais pas les frais administratifs (ex. : frais d’inscription, frais technologiques) ou les frais de subsistance (logement, nourriture, transport). Par exemple, les bourses du gouvernement du Québec pour les formations collégiales peuvent inclure une exemption des frais majorés, mais les autres frais restent à la charge de l’étudiant.</p>
+        
+        <p><strong>Bourses avec allocation financière :</strong> Les bourses de recherche (ex. : PBEEE pour doctorat ou postdoctorat) offrent souvent une allocation mensuelle ou annuelle (ex. : 25 000 $ CAD/an pour le doctorat) pour couvrir les frais de subsistance en plus de l’exemption des frais de scolarité. Ces montants peuvent suffire à couvrir la majorité des dépenses, mais cela dépend de votre style de vie et de la ville (Montréal, Québec, etc.).</p>
+        
+        <p><strong>Limitations :</strong> Aucune bourse ne garantit une couverture intégrale de tous les frais (études, logement, transport, assurance maladie, etc.) dans tous les cas. Les étudiants doivent souvent prévoir un budget complémentaire pour les frais non couverts, comme l’assurance maladie obligatoire (environ 600-900 $ CAD/an) si elle n’est pas incluse.</p>
+        
+        <p><strong>Conseils pour maximiser la couverture :</strong> Postulez à plusieurs bourses (ex. : bourses universitaires + bourses du FRQ) pour cumuler les avantages, si les règlements le permettent. Vérifiez les critères spécifiques sur les sites d’EduCanada, des universités ou du FRQ. Si vous travaillez avec AIRIQ, mentionnez votre intérêt pour les bourses lors de l’évaluation du CSQ, et nous vous orienterons vers les options les plus adaptées.</p>
+        
+        <p>Pour des informations précises, consultez le site de l’établissement visé ou contactez-nous à <strong>contact@airiq.org</strong> pour un accompagnement personnalisé dans votre projet d’études au Québec.</p>
+      </div>
+</div>
+</div>
+</div>
+  </div>
+</section>
+
+<!-- STYLE -->
+<style>
+  .faq-item {
+    background: #fff;
+    border-left: 5px solid #ff6600;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .faq-item:hover {
+    transform: translateX(5px);
+  }
+
+  .titre-faq {
+    font-weight: bold;
+    font-size: 18px;
+    color: #003366; /* bleu marine */
+  }
+
+  .info-faq {
+    display: none;
+    margin-top: 10px;
+    font-size: 16px;
+    color: #444;
+    line-height: 1.5;
+  }
+
+  .faq-item.active .info-faq {
+    display: block;
+  }
+</style>
+
+<!-- SCRIPT -->
+<script>
+  const faqItems = document.querySelectorAll(".faq-item");
+  faqItems.forEach(item => {
+    item.addEventListener("click", () => {
+      item.classList.toggle("active");
+    });
+  });
+</script>
+<section id="contact" style="background:#f9f9f9; padding:60px 20px;">
+  <!-- Image de couverture -->
+  <div style="position:relative; max-width:1200px; margin:auto; margin-bottom:40px;">
+    <img src="contact.jpg" alt="Contact EJC" style="width:100%; border-radius:15px; object-fit:cover; height:400px;">
+    <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#fff; text-align:center;">
+      <h2 style="font-size:36px; font-weight:bold; text-shadow:2px 2px 5px rgba(0,0,0,0.6);">Contactez AIRIQ</h2>
+      <p style="font-size:20px; text-shadow:1px 1px 3px rgba(0,0,0,0.6); max-width:700px; margin:auto;">
+        Nous sommes là pour répondre à toutes vos questions et vous accompagner dans vos démarches professionnelles.
+      </p>
+    </div>
+  </div>
+
+  <!-- Informations de contact -->
+  <div style="max-width:900px; margin:auto; display:grid; grid-template-columns: repeat(2, 1fr); grid-template-rows: auto auto; gap:30px; text-align:center;">
+
+    <div style="background:#0077cc; color:#fff; padding:25px; border-radius:12px; box-shadow:0 6px 15px rgba(0,0,0,0.1);">
+      <h3 style="margin-bottom:10px;">📞 Téléphone</h3>
+      <p style="font-size:18px;">+229 90 12 34 56</p>
+    </div>
+
+    <div style="background:#ff6600; color:#fff; padding:25px; border-radius:12px; box-shadow:0 6px 15px rgba(0,0,0,0.1);">
+      <h3 style="margin-bottom:10px;">📧 Email</h3>
+      <p style="font-size:18px;">contact@ejc.com</p>
+    </div>
+
+    <div style="background:#0077cc; color:#fff; padding:25px; border-radius:12px; box-shadow:0 6px 15px rgba(0,0,0,0.1);">
+      <h3 style="margin-bottom:10px;">🏢 Adresse</h3>
+      <p style="font-size:18px;">12 Rue des Entrepreneurs, Cotonou, Bénin</p>
+    </div>
+
+    <div style="background:#ff6600; color:#fff; padding:25px; border-radius:12px; box-shadow:0 6px 15px rgba(0,0,0,0.1);">
+      <h3 style="margin-bottom:10px;">⏰ Horaires</h3>
+      <p style="font-size:18px;">Lundi - Vendredi : 8h à 17h</p>
+    </div>
+
+  </div>
+
+  <!-- Bouton Contactez-nous -->
+  <div style="text-align: center; margin-top: 40px;">
+    <a href="contact-form.html" class="contact-btn" style="display: inline-block; padding: 12px 25px; background-color: #005baa; color: #fff; text-decoration: none; font-size: 18px; font-weight: bold; border-radius: 8px; transition: all 0.3s ease; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">
+      Contactez-nous
+    </a>
+  </div>
+</section>
+
+<style>
+  /* Bouton */
+  .contact-btn:hover {
+    background-color: #ff6600;
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    #contact {
+      padding: 40px 15px;
+    }
+    .contact-btn {
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+  }
+</style>
+
+<footer style="background: linear-gradient(135deg,#003366,#001f3f); color:#fff; padding:60px 20px; font-family:Arial, sans-serif;">
+  <div style="max-width:1200px; margin:auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:30px;">
+
+    <!-- Logo et description -->
+    <div>
+      <h2 style="font-size:28px; margin-bottom:15px; color:#ff6600;">AIRIQ</h2>
+      <p>Accompagner les jeunes diplômés et professionnels dans leur réussite internationale.</p>
+    </div>
+
+    <!-- Liens rapides -->
+    <div>
+      <h3 style="margin-bottom:15px; color:#ff6600;">Liens rapides</h3>
+      <ul style="list-style:none; padding:0;">
+        <li><a href="#accueil" style="color:#fff; text-decoration:none; transition:0.3s;">Accueil</a></li>
+        <li><a href="#temoignages" style="color:#fff; text-decoration:none; transition:0.3s;">Témoignages</a></li>
+        <li><a href="#faq" style="color:#fff; text-decoration:none; transition:0.3s;">FAQ</a></li>
+        <li><a href="#contact" style="color:#fff; text-decoration:none; transition:0.3s;">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <h3 style="margin-bottom:15px; color:#ff6600;">Contact</h3>
+      <p>📞 +229 90 12 34 56</p>
+      <p>📧 contact@ejc.com</p>
+      <p>🏢 12 Rue des Entrepreneurs, Cotonou, Bénin</p>
+    </div>
+
+    <!-- Réseaux sociaux -->
+    <div>
+      <h3 style="margin-bottom:15px; color:#ff6600;">Suivez-nous</h3>
+      <p>
+        <a href="#" style="color:#fff; margin-right:10px; text-decoration:none; transition:0.3s;">🌐 Facebook</a>
+        <a href="#" style="color:#fff; margin-right:10px; text-decoration:none; transition:0.3s;">🐦 Twitter</a>
+        <a href="#" style="color:#fff; text-decoration:none; transition:0.3s;">💼 LinkedIn</a>
+      </p>
+    </div>
+
+  </div>
+
+  <div style="text-align:center; margin-top:40px; font-size:14px; color:#ccc;">
+    &copy; 2025 EJC. Tous droits réservés.
+  </div>
+</footer>
+
+<!-- STYLE HOVER -->
+<style>
+  footer a:hover {
+    color:#ff6600;
+  }
+
+  @media (max-width:768px){
+    footer div {
+      text-align:center;
+    }
+  }
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
